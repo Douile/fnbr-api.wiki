@@ -18,8 +18,8 @@ _Class for all items returned by API_
 * ```featured``` (boolean) - 
 ---
 ## Functions
-### url
-```url(name,json,default)```
+### load
+```load(name,json,default)```
 #### arguments
 * ```name``` (string) - Name of index to lookup
 * ```json``` (object/dict) - json of item
