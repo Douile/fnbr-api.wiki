@@ -1,7 +1,7 @@
 # APIResponse
 _Response from all [APIRequests](/Douile/fnbr-api/wiki/class_APIRequest)_
 ## Constructor
-```ApiResponse(response)```
+```APIResponse(response)```
 * ```response``` (requests.response) - raw response from requests get request
 ## Variables
 * ```headers``` (object/dict) - Response headers
