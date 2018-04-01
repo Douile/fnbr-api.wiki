@@ -7,8 +7,8 @@
 ## Responses
 * [APIResponse](/Douile/fnbr-api/wiki/class_APIResponse) (parent)
 * [ShopResponse](/Douile/fnbr-api/wiki/class_ShopResponse)
-* [StatResponse](/Douile/fnbr-api/wiki/class_StatResponse)
 * [ImageResponse](/Douile/fnbr-api/wiki/class_ImageResponse)
+* [StatResponse](/Douile/fnbr-api/wiki/class_StatResponse)
 ## Response data
 * [Item](/Douile/fnbr-api/wiki/class_Item)
 * [StatItem](/Douile/fnbr-api/wiki/class_StatItem)
