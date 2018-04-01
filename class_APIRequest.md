@@ -9,7 +9,7 @@ _Parent class for all API Requests_
 * ```key``` (string) - API key set
 * ```endpoint``` (string) - endpoint
 * ```arguments``` (object/dict) - arguments
-* ```response``` (APIResponse) - Response from ```self.send()``` only set after send has been called
+* ```response``` ([APIResponse](/Douile/fnbr-api/wiki/class_APIResponse)) - Response from ```self.send()``` only set after send has been called
 ---
 ## Functions
 ### url
@@ -28,4 +28,4 @@ _Parent class for all API Requests_
 ```send()```
 Sends the api request
 #### returns 
-```response``` (APIResponse) - response from the request
+```response``` ([APIResponse](/Douile/fnbr-api/wiki/class_APIResponse)) - response from the request
