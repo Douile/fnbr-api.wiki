@@ -1,6 +1,6 @@
 # FNBR Documentation
---- 
-Contents
+# Contents
+---
 # Classes
 ## Requests
 * APIRequest (parent)
@@ -16,9 +16,11 @@ Contents
 * Item
 * StatItem
 * StatRarity
+---
 # Functions
 * bounds
 *uriencode
+---
 # Constants
 * BASEURL
 * VALID_IMAGE_TYPES
