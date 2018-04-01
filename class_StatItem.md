@@ -5,7 +5,7 @@ _Class for all stat items returned by API_
 * ```json``` (object/dict) - raw json data of item
 ## Variables
 * ```type``` (string) - 
-* ```rarity``` (Array of [StatRarity](/Douile/fnbr-api/wiki/class_StatItem)) - 
+* ```rarity``` (Array of [StatRarity](/Douile/fnbr-api/wiki/class_StatRarity)) - 
 ---
 ## Functions
 ### load
