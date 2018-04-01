@@ -29,4 +29,4 @@ _Child of [APIRequest](/Douile/fnbr-api/wiki/class_APIRequest)_
 ```send()```
 Sends the api request
 #### returns 
-```response``` (APIResponse) - response from the request
+```response``` ([APIResponse](/Douile/fnbr-api/wiki/class_APIResponse)) - response from the request
