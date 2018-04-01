@@ -1,1 +1,1 @@
-Welcome to the fnbr-api wiki!
+[Documentation](/Documentation)
