@@ -1,6 +1,3 @@
-# FNBR Documentation
-# Contents
----
 # Classes
 ## Requests
 * [APIRequest](/Douile/fnbr-api/wiki/class_APIRequest) (parent)
