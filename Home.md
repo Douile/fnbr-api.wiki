@@ -1,4 +1,5 @@
-# Examples
+# FNBR Documentation
+## Examples
 ***All for python 3.5***
 ### Retreive today's shop
 ```python
@@ -50,31 +51,29 @@ if response.status == 200 and response.type == fnbr.STAT_TYPE:
 else:
   print('Error getting stats')
 ```
-
-# FNBR Documentation
-# Contents
+## Contents
 ---
-# Classes
-## Requests
+## Classes
+### Requests
 * [APIRequest](/Douile/fnbr-api/wiki/class_APIRequest) (parent)
 * [Images](/Douile/fnbr-api/wiki/class_Images)
 * [Shop](/Douile/fnbr-api/wiki/class_Shop)
 * [Stat](/Douile/fnbr-api/wiki/class_Stat)
-## Responses
+### Responses
 * [APIResponse](/Douile/fnbr-api/wiki/class_APIResponse) (parent)
 * [ShopResponse](/Douile/fnbr-api/wiki/class_ShopResponse)
 * [ImageResponse](/Douile/fnbr-api/wiki/class_ImageResponse)
 * [StatResponse](/Douile/fnbr-api/wiki/class_StatResponse)
-## Response data
+### Response data
 * [Item](/Douile/fnbr-api/wiki/class_Item)
 * [StatItem](/Douile/fnbr-api/wiki/class_StatItem)
 * [StatRarity](/Douile/fnbr-api/wiki/class_StatRarity)
 ---
-# Functions
+## Functions
 * [bounds](/Douile/fnbr-api/wiki/func_bounds)
 * [uriencode](/Douile/fnbr-api/wiki/func_uriencode)
 ---
-# Constants
+## Constants
 * [BASEURL](/Douile/fnbr-api/wiki/const_BASEURL)
 * [VALID_IMAGE_TYPES](/Douile/fnbr-api/wiki/const_VALID_IMAGE_TYPES)
 * [VALID_IMAGE_LIMIT_MIN](/Douile/fnbr-api/wiki/const_VALID_IMAGE_LIMIT_MIN)
